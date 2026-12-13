@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Atom</title>
+  <rect width="32" height="32" rx="8" fill="#00785b"/>
+  <path fill="white" fill-rule="evenodd" d="M6 25 13 7h6l7 18h-4.8l-1.4-4H12l-1.4 4Zm7.3-7.5h5.3L16 10Z"/>
+</svg>

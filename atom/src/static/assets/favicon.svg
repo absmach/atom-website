@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Atom</title>
+  <rect width="32" height="32" rx="8" fill="#0b1c18"/>
+  <g fill="none" stroke-width="2.8">
+    <ellipse cx="16" cy="16" rx="12.2" ry="5.1" stroke="#38d99b"/>
+    <ellipse cx="16" cy="16" rx="5.1" ry="12.2" stroke="#f2fff9"/>
+    <path d="M3.8 16a12.2 5.1 0 0 0 24.4 0" stroke="#55f7b7"/>
+  </g>
+</svg>

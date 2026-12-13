@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-label="Atom">
+  <title>Atom</title>
+  <defs>
+    <radialGradient id="glow" cx="30%" cy="35%" r="65%">
+      <stop stop-color="#1baf79" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#1baf79" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0 64 32M0 32 64 0" fill="none" stroke="#58ffb6" stroke-opacity=".065"/>
+      <circle cx="32" cy="16" r="1.25" fill="#58ffb6" opacity=".18"/>
+    </pattern>
+    <linearGradient id="loop" x2="0" y2="1">
+      <stop stop-color="#1baf79"/>
+      <stop offset=".5" stop-color="#37d394"/>
+      <stop offset="1" stop-color="#58ffb6"/>
+    </linearGradient>
+    <linearGradient id="near" x2="0" y2="1">
+      <stop stop-color="#37d394"/>
+      <stop offset="1" stop-color="#58ffb6"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="639" height="159" rx="16" fill="#090b0a" stroke="#263b32"/>
+  <rect x="1" y="1" width="638" height="158" rx="15" fill="url(#glow)"/>
+  <rect x="1" y="1" width="638" height="158" rx="15" fill="url(#grid)"/>
+  <g transform="translate(216 80) scale(.21)" fill="none">
+    <ellipse rx="202" ry="81" stroke="url(#loop)" stroke-width="36"/>
+    <ellipse rx="78" ry="205" stroke="#defdef" stroke-width="26"/>
+    <path d="M-202 0a202 81 0 0 0 404 0" stroke="url(#near)" stroke-width="36"/>
+  </g>
+  <g transform="translate(283 105) scale(.08 -.08)" fill="#f4f6f5">
+    <path transform="translate(0 0)" d="M225 -12Q141 -12 90 26Q39 65 39 134Q39 203 82 242Q125 281 213 298L390 333Q390 389 364 417Q338 446 288 446Q243 446 216 425Q190 404 181 364L48 370Q63 455 125 500Q188 546 288 546Q403 546 462 489Q521 432 521 324L521 132Q521 110 528 102Q536 95 551 95L567 95L567 0Q561 -2 547 -3Q534 -5 520 -5Q487 -5 460 6Q434 17 419 43Q405 70 405 116L417 108Q408 73 382 45Q356 18 315 3Q275 -12 225 -12M252 83Q294 83 325 99Q356 115 373 145Q390 175 390 215L390 245L254 217Q212 209 193 191Q175 174 175 146Q175 116 195 99Q215 83 252 83Z"/>
+    <path transform="translate(519 0)" d="M284 0Q204 0 166 37Q129 74 129 154L129 660L260 660L260 167Q260 130 276 115Q292 101 326 101L401 101L401 0L284 0M45 433L45 534L401 534L401 433L45 433Z"/>
+    <path transform="translate(886 0)" d="M303 -12Q223 -12 163 22Q104 57 71 120Q39 183 39 267Q39 352 71 414Q104 477 163 511Q223 546 303 546Q382 546 441 511Q501 477 533 414Q566 352 566 267Q566 183 533 120Q501 57 441 22Q382 -12 303 -12M303 93Q364 93 397 139Q431 185 431 267Q431 349 397 395Q364 441 303 441Q242 441 208 395Q175 349 175 267Q175 185 208 139Q242 93 303 93Z"/>
+    <path transform="translate(1428 0)" d="M70 0L70 534L188 534L193 404L180 409Q190 453 212 483Q235 513 267 529Q299 546 338 546Q406 546 448 507Q490 469 501 402L484 402Q492 449 514 481Q537 513 570 529Q603 546 645 546Q701 546 741 523Q781 500 802 454Q824 409 824 344L824 0L692 0L692 309Q692 374 670 407Q649 440 603 440Q573 440 551 424Q530 408 518 378Q507 348 507 305L507 0L386 0L386 305Q386 370 366 405Q346 440 298 440Q268 440 246 424Q225 408 213 378Q201 348 201 305L201 0L70 0Z"/>
+  </g>
+</svg>

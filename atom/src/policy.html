@@ -1,0 +1,30 @@
+        <form class="simulator">
+          <div class="request"><svg><use href="#chip"/></svg><code>meter-001</code> <span>publish</span> <code>telemetry</code>
+            <button type="reset" class="icon" aria-label="Reset policy" title="Reset policy"><svg><use href="#reset"/></svg></button>
+          </div>
+          <div class="rules">
+            <label>Device active<input name="active" type="checkbox" role="switch" checked></label>
+            <label>Publisher role assigned<input name="publisher" type="checkbox" role="switch" checked></label>
+            <label>Explicit deny rule<input name="deny" type="checkbox" role="switch"></label>
+          </div>
+          <div class="verdict" role="status" aria-live="polite">
+            <strong><svg><use href="#check"/></svg><span>Allow</span></strong>
+            <span class="reason">The publisher role allows this device to publish telemetry.</span>
+          </div>
+          <details class="example">
+            <summary>GraphQL example</summary>
+            <p>Pass the IDs for <code>meter-001</code> and the telemetry channel as variables. The request stays the same when permissions change.</p>
+            <pre tabindex="0"><code>mutation Check($device: ID!, $channel: ID!) {
+  authzCheck(input: {
+    subjectId: $device
+    action: "publish"
+    resourceId: $channel
+  }) {
+    allowed
+  }
+}</code></pre>
+            <div class="response">Simulated response
+              <code>{"data":{"authzCheck":{"allowed":<b>true</b>}}}</code>
+            </div>
+          </details>
+        </form>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-224 -224 448 448" role="img" aria-label="Atom">
+  <title>Atom</title>
+  <defs>
+    <linearGradient id="loop" x2="0" y2="1">
+      <stop stop-color="#1baf79"/>
+      <stop offset=".5" stop-color="#37d394"/>
+      <stop offset="1" stop-color="#58ffb6"/>
+    </linearGradient>
+    <linearGradient id="near" x2="0" y2="1">
+      <stop stop-color="#37d394"/>
+      <stop offset="1" stop-color="#58ffb6"/>
+    </linearGradient>
+  </defs>
+  <g fill="none">
+    <ellipse rx="202" ry="81" stroke="url(#loop)" stroke-width="36"/>
+    <ellipse rx="78" ry="205" stroke="#defdef" stroke-width="26"/>
+    <path d="M-202 0a202 81 0 0 0 404 0" stroke="url(#near)" stroke-width="36"/>
+  </g>
+</svg>

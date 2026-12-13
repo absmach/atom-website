@@ -1,0 +1,13 @@
+{
+  "name": "atom-website",
+  "private": true,
+  "description": "Static product website for Atom by Abstract Machines",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node atom/src/build.mjs",
+    "dev": "npm run build && python3 -m http.server 4173 --bind 127.0.0.1 --directory atom/dist",
+    "check": "npm run build && python3 scripts/check.py"
+  }
+}

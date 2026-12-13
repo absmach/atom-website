@@ -1,0 +1,29 @@
+# Generated site and dependencies
+/atom/dist/
+node_modules/
+__pycache__/
+*.log
+
+# Local design previews
+/design/
+/preview
+
+# Local workspaces and hosting
+.agents/
+.aws/
+.codex/
+.openai/
+.sites-runtime/
+.wrangler/
+.dev.vars*
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
