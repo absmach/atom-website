@@ -49,6 +49,11 @@ Run `npm run check` to rebuild the site and check JavaScript syntax, page
 metadata, local links, fragments, and assets. For changes to interactive
 examples, test both themes and keyboard navigation on the affected pages.
 
-Publish the contents of `atom/dist/` to a static host. The build replaces
-this directory each time. Keep the [Geist font license](atom/src/static/assets/Geist-LICENSE.txt)
-with the fonts.
+Cloudflare Workers builds `main` with `npm run build` and runs `npx wrangler deploy`
+from the repository root. [wrangler.jsonc](wrangler.jsonc) points the
+`atom-website` Worker at `atom/dist/` for [atom.absmach.eu](https://atom.absmach.eu/).
+After building, run `npx wrangler deploy --dry-run` to check the configuration
+without publishing.
+
+The build replaces `atom/dist/` each time. Keep the
+[Geist font license](atom/src/static/assets/Geist-LICENSE.txt) with the fonts.
