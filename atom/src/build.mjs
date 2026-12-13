@@ -1,5 +1,5 @@
 import { cpSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-import { actions, codePanel, docs, git, icon, sections, start } from './components.mjs';
+import { actions, codePanel, docs, escapeHtml, git, icon, sections, start } from './components.mjs';
 import { hardware } from './hardware.mjs';
 import { products } from './products.mjs';
 import { examples, stories } from './stories.mjs';
@@ -7,6 +7,9 @@ import { architecture, deploymentArt, illustration } from './visuals.mjs';
 import { reference, walkthrough } from './walkthroughs.mjs';
 
 const output = new URL('../dist/', import.meta.url);
+const origin = 'https://atom.absmach.eu';
+const cardImage = `${origin}/assets/og-image.png`;
+const cardAlt = 'Atom — Your backend. Secure by design. Open source. Rust, PostgreSQL and SQLite.';
 // Drop obsolete pages and assets before copying the current site.
 rmSync(output, { recursive: true, force: true });
 cpSync(new URL('./static/', import.meta.url), output, { recursive: true });
@@ -54,7 +57,11 @@ const footer = `<footer><div class="wrap foot">
   <div><h3>Open source</h3><a href="about.html">About Atom</a><a href="${git}">GitHub</a><a href="${git}/issues">Issues</a><a href="${git}/blob/main/LICENSE">Apache 2.0</a></div>
 </div></footer>`;
 
-function page(slug, title, description, body, script = '') {
+function page(slug, pageTitle, pageDescription, body, script = '') {
+  // Cloudflare serves each HTML page at its extensionless URL.
+  const url = `${origin}/${slug === 'index' ? '' : slug}`;
+  const title = escapeHtml(pageTitle).replaceAll('"', '&quot;');
+  const description = escapeHtml(pageDescription).replaceAll('"', '&quot;');
   const html = `<!doctype html>
 <html lang="en">
 <head>
@@ -62,6 +69,22 @@ function page(slug, title, description, body, script = '') {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${title}</title>
   <meta name="description" content="${description}">
+  <link rel="canonical" href="${url}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Atom">
+  <meta property="og:url" content="${url}">
+  <meta property="og:title" content="${title}">
+  <meta property="og:description" content="${description}">
+  <meta property="og:image" content="${cardImage}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="${cardAlt}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${title}">
+  <meta name="twitter:description" content="${description}">
+  <meta name="twitter:image" content="${cardImage}">
+  <meta name="twitter:image:alt" content="${cardAlt}">
   <meta name="theme-color" content="#090b0a">
   <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml" sizes="any">
   <script src="theme.js"></script>

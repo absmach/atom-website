@@ -24,7 +24,7 @@ export function sections(heading, symbols, steps, guides) {
   </div></section>`;
 }
 
-const escapeHtml = (text) =>
+export const escapeHtml = (text) =>
   text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 
 function highlight(code) {

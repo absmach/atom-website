@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Atom link preview</title>
+  <link rel="stylesheet" href="../atom/dist/style.css">
+  <style>
+    body {
+      position: relative;
+      isolation: isolate;
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      padding: 68px 72px;
+      background: radial-gradient(ellipse 52% 85% at 79% 50%, #113124, transparent 75%), var(--bg);
+    }
+    .brand {
+      font-size: 58px;
+      gap: 14px;
+    }
+    h1 {
+      margin-top: 104px;
+      font-size: 76px;
+      line-height: 1.07;
+      font-weight: 560;
+      letter-spacing: -.06em;
+    }
+    .hardware {
+      z-index: -1;
+      width: 960px;
+      mask-image: linear-gradient(to right, transparent 22%, black 27%);
+      left: 75.5%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .stack {
+      position: absolute;
+      bottom: 76px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      color: #c1ccc6;
+      font: 450 24px Mono, monospace;
+      letter-spacing: -.04em;
+    }
+    .stack i {
+      background: var(--mint);
+      border-radius: 50%;
+      width: 6px;
+      height: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="brand"><img src="../atom/dist/assets/atom.svg" width="68" height="68" alt="">atom</div>
+  <h1>Your backend.<br><em>Secure by design.</em></h1>
+  <div class="hardware"></div>
+  <div class="stack">Open source <i></i> Rust <i></i> PostgreSQL <i></i> SQLite</div>
+</body>
+</html>

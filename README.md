@@ -57,3 +57,16 @@ without publishing.
 
 The build replaces `atom/dist/` each time. Keep the
 [Geist font license](atom/src/static/assets/Geist-LICENSE.txt) with the fonts.
+
+## Link previews
+
+Each page has its own title, description, and canonical URL. All pages share
+the [preview image](atom/src/static/assets/og-image.png). To refresh it, run
+`npm run build` and capture [the card template](scripts/og-card.html) at
+1200 × 630 pixels. With Playwright and its Chromium browser installed, run
+
+```sh
+npx playwright screenshot --viewport-size=1200,630 \
+  "file://$PWD/scripts/og-card.html" atom/src/static/assets/og-image.png
+npm run check
+```
